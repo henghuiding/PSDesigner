@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="PSDesigner - Xincheng Shuai">
+  <!-- <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS"> -->
+  <meta name="keywords" content="AIGC, visual generation, machine learning, computer vision, graphic design, poster design, poster generation, AI">
+  <meta name="author" content="Xincheng Shuai, Song Tang, Yutong Huang, Henghui Ding, Dacheng Tao">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Fudan University">
+  <meta property="og:title" content="PSDesigner">
+  <!-- <meta property="og:description" content=""> -->
+  <meta property="og:url" content="">
+  <meta property="og:image" content="static/images/teaser.jpg">
+  <meta property="og:image:alt" content="PSDesigner - Research Preview">
+  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
+  <meta property="article:author" content="Xincheng Shuai">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="AIGC">
+
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title" content="PSDesigner: Automated Graphic Design with a Human-Like Creative Workflow">
+  <meta name="citation_author" content="Xincheng Shuai">
+  <meta name="citation_author" content="Song Tang">
+  <meta name="citation_author" content="Yutong Huang">
+  <meta name="citation_author" content="Henghui Ding">
+  <meta name="citation_author" content="Dacheng Tao">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="CVPR 2026">
+  <!-- <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf"> -->
+  
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+
+  <title>PSDesigner</title>
+
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/x-icon" href="static/images/fudancvl.webp">
+  <link rel="apple-touch-icon" href="static/images/fudancvl.webp">
+  
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/x-icon" href="static/images/fudancvl.webp">
+  <link rel="apple-touch-icon" href="static/images/fudancvl.webp">
+  
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+  
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+  <script defer src="static/js/tex-mml-chtml.js"></script>
+  
+
+</head>
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">PSDesigner: Automated Graphic Design with a Human-Like Creative Workflow</h1>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://github.com/xinchengshuai/" target="_blank">Xincheng Shuai<sup>1,*</sup></a>,</span>
+                <span class="author-block">
+                <a href="" target="_blank">Song Tang<sup>1,*</sup></a>,</span>
+                <span class="author-block">
+                <a href="" target="_blank">Yutong Huang<sup>1</sup></a>,</span>
+                <span class="author-block">
+                  <a href="https://henghuiding.com/" target="_blank">Henghui Ding<sup>1,✉</sup></a>,</span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=RwlJNLcAAAAJ&hl=en" target="_blank">Dacheng Tao<sup>2</sup></a>
+                </span>
+                </div>
+                <div class="is-size-5 publication-authors">
+                  <span class="author-block"> <sup>* </sup> Equal Contribution, <sup>✉ </sup>Corresponding Author <br><sup>1 </sup>Fudan University, <sup>2 </sup>Nanyang Technological University<br>CVPR 2026</span>
+                  <!-- <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution, </small> -->
+                </div>
+
+                  <div class="column has-text-centered">
+                    <div class="publication-links">
+                         <!-- TODO: Update with your arXiv paper ID -->
+                      <span class="link-block">
+                        <a href="" target="_blank"
+                        class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-pdf"></i>
+                        </span>
+                        <span>Paper</span>
+                      </a>
+                    </span>
+
+                  <span class="link-block">
+                    <a href="https://github.com/FudanCVL/PSDesigner" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span>
+
+                <!-- TODO: Update with your arXiv paper ID -->
+                <!-- <span class="link-block">
+                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Teaser video-->
+<!-- <section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img src="static/images/teaser.jpg" alt="Teaser image" style="width:100%; height:auto;" loading="eager">
+      <h2 class="subtitle has-text-centered">
+      </h2>
+    </div>
+  </div> -->
+</section>
+<!-- End teaser video -->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Graphic design is a creative and innovative process that plays a crucial role in applications such as e-commerce and advertising. However, developing an automated design system that can faithfully translate user intentions into editable design files remains an open challenge. Although recent studies have leveraged powerful text-to-image models and MLLMs to assist graphic design, they typically simplify professional workflows, resulting in limited flexibility and intuitiveness. To address these limitations, we propose <b>PSDesigner</b>, an automated graphic design system that emulates the creative workflow of human designers. Building upon multiple specialized components, PSDesigner collects theme-related assets based on user instructions, and autonomously infers and executes tool calls to manipulate design files, such as integrating new assets or refining inferior elements. To endow the system with strong tool-use capabilities, we construct a design dataset, <b>CreativePSD</b>, which contains a large amount of high-quality PSD design files annotated with operation traces across a wide range of design scenarios and artistic styles, enabling models to learn expert design procedures. 
+            Extensive experiments demonstrate that PSDesigner outperforms existing methods across diverse graphic design tasks, empowering non-specialists to conveniently create production-quality designs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+
+
+
+<section class="hero ">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h2 class="title">Challenges in Automatic Graphic Design</h2>
+        <p>
+          Existing methods struggle to create professional graphic design file (eg., Adobe Photoshop Document, PSD) with complicated layer structure, hindering their applications. The following example illustrates the complexity of the PSD format.
+        </p>
+        <br>
+        <div class="has-text-centered">
+          <img src="static/images/psd-format.jpg" alt="PSD Format" style="width:100%; height:auto;" loading="eager">
+        </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="hero is-light">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h2 class="title">Methodology</h2>
+      <div class="content has-text-justified" style="margin-top: 20px;">
+        <p>
+          <strong>Construction of PSD-based dataset CreativePSD:</strong> 
+          We first present <b>CreativePSD</b>, a large-scale collection of PSD-format design files with annotated operation traces, enabling our <b>PSDesigner</b> to learn professional design processes from human designers. In particular, it consists of two subsets, designed for training the model for asset integration and layer refinement, respectively. The following figure illustrates the construction pipeline of the CreativePSD: We first collect high-quality PSD files, while grouping the layers based on their underlying visual concepts. Then, we parse the PSD files and extract essential information, such as raw assets, metadata, and intermediate renders. Finally, we use the extracted data to construct the training data for asset integration and layer refinement.
+        <!-- </p> -->
+        <div class="has-text-centered">
+          <img src="static/images/dataset-pipeline.jpg" alt="CreativePSD Dataset" style="width:100%; height:auto;" loading="eager">
+        </div>  
+        </p>
+        <br>
+        <p>
+          <strong>Design workflows from human experts and PSDesigner:</strong> 
+          Similarly, both of human designers and PSDesigner begin by collecting theme-related assets based on the user instructions. Next, they iteratively integrate these assets, where a bottom-up traversal is performed on the nested hierarchy, first at the group level and then at the asset level. In particular, each step consists of planning (①) and inserting (②) the current asset, then identifying deficiencies (③) and performing refinements (④). The above steps are repeated until all assets are integrated into the design file.
+          <div class="has-text-centered">
+            <img src="static/images/teaser.jpg" alt="PSDesigner Workflow" style="width:100%; height:auto;" loading="eager">
+          </div>
+        </p>
+
+        <br>
+        <p>
+          <strong>The architecture of PSDesigner:</strong> As indicated in the above figure, PSDesigner consists of following components. Specifically, <em>AssetCollector</em> first collects theme-related assets based on user instructions. Then, <em>GraphicPlanner</em>, trained on our CreativePSD, predicts tool calls based on the current design. In particular, it performs on two design modes for incorporating new assets and refining the inferior layers, respectively. Finally, <em>ToolExecutor</em> performs these tool calls to manipulate the PSD file.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero">
+  
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h2 class="title">Experiments</h2>
+      <div class="content has-text-justified" style="margin-bottom: 20px;">
+        <p>
+         To demonstrate the effectiveness of our method, we conduct the following experiments. <b>(1).</b> We first evaluate the model’s ability to directly translate user intentions into final designs. <b>(2).</b> We further assess the model’s capability to perform graphic design composition based on the given assets. Specifically, we use the test data from Crello-v5 to evaluate the model performance in simple design scenarios. We further evaluate our method on copyright-free PSD files as a complement, featuring complex layer hierarchies.
+        </p>
+      </div>
+      <div class="has-text-centered">
+        <img src="static/images/graphic-design.jpg" alt="Multilingual" style="width:100%; height:auto;" loading="eager">
+        <p class="has-text-centered" style="margin: 10px 0 30px 0; font-size: 0.95em;">
+          <strong>Performance in graphic design</strong>.
+        </p>
+        <img src="static/images/graphic-composition.jpg" alt="Complex" style="width:100%; height:auto;" loading="eager">
+        <p class="has-text-centered" style="margin: 10px 0 30px 0; font-size: 0.95em;">
+          <strong>Performance in graphic composition (Crello-v5)</strong>.
+        </p>
+        <img src="static/images/graphic-composition-2.jpg" alt="Complex" style="width:100%; height:auto;" loading="eager">
+        <p class="has-text-centered" style="margin: 10px 0 30px 0; font-size: 0.95em;">
+          <strong>Performance in graphic composition (PSD benchmark)</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@inproceedings{shuai2026psdesigner,
+        title={PSDesigner: Automated Graphic Design with a Human-Like Creative Workflow},
+        author={Shuai, Xincheng and Tang, Song and Huang, Yutong and Ding, Henghui and Tao, Dacheng},
+        booktitle={CVPR},
+        year={2026}
+      }</code></pre>
+    </div>
+</section>
+<!--End BibTex citation -->
+
+
+<a href="https://clustrmaps.com/site/1c9k0" title="Visit tracker" target="_blank"><img src="//www.clustrmaps.com/map_v2.png?d=ZMnQxEEltHYuvE95OEp7Nnud244uKTviYcaH_x6CV80&cl=ffffff" height="1" width="1"/ style="display:block;margin-top:5px;margin-bottom:0px;margin-left:auto;text-align:right"></a>
+
+<!-- 
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <video poster="" id="tree" autoplay controls muted loop height="90%">
+        <source src="static/videos/2041.mp4"
+        type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section> -->
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            <center><font size=2>© FudanCVL | Last updated: 26/03/2026</font></center>
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
+
+
